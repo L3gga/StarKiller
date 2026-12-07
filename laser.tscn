@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://kiodlvyfit77"]
+
+[ext_resource type="Script" uid="uid://n6mtdyaefmww" path="res://laser_r.gd" id="1_6vqwg"]
+[ext_resource type="Texture2D" uid="uid://bd4nvve38nm0j" path="res://projectile.png" id="1_fn5yt"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_jx0a2"]
+radius = 0.8639304
+height = 3.4557226
+
+[node name="laser" type="RigidBody2D" unique_id=771730003]
+show_behind_parent = true
+position = Vector2(-3.8146973e-06, 9.536743e-07)
+scale = Vector2(2.315, 2.315)
+collision_mask = 0
+lock_rotation = true
+script = ExtResource("1_6vqwg")
+
+[node name="coll_l" type="CollisionShape2D" parent="." unique_id=95508483]
+position = Vector2(0, -7.385)
+rotation = 1.5707964
+scale = Vector2(0.365, 2.66)
+shape = SubResource("CapsuleShape2D_jx0a2")
+
+[node name="coll_l2" type="CollisionShape2D" parent="." unique_id=1024840212]
+position = Vector2(0, 7.105)
+rotation = 1.5707964
+scale = Vector2(0.365, 2.66)
+shape = SubResource("CapsuleShape2D_jx0a2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1516546227]
+position = Vector2(0, 6.305)
+rotation = -0.7853982
+texture = ExtResource("1_fn5yt")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1495984700]
+position = Vector2(0, -8.016)
+rotation = -0.7853982
+texture = ExtResource("1_fn5yt")

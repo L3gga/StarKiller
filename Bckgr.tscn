@@ -1,0 +1,32 @@
+[gd_scene load_steps=5 format=3 uid="uid://wndfsx408q7v"]
+
+[ext_resource type="Script" path="res://bckgr.gd" id="1_c2gie"]
+[ext_resource type="PackedScene" uid="uid://bjguuuoilsk0m" path="res://player.tscn" id="1_vudbk"]
+[ext_resource type="Texture2D" uid="uid://7hp7vvoq0wr5" path="res://back_stars.png" id="2_xt0yt"]
+[ext_resource type="PackedScene" uid="uid://ba0o765cwrgp5" path="res://asteroid.tscn" id="3_0trug"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_c2gie")
+
+[node name="Player" parent="." instance=ExtResource("1_vudbk")]
+position = Vector2(589, 527)
+scale = Vector2(1.58, 1.58)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+show_behind_parent = true
+position = Vector2(582, 331.5)
+scale = Vector2(1.60598, 1.6256)
+texture = ExtResource("2_xt0yt")
+
+[node name="RigidBody2D" parent="." instance=ExtResource("3_0trug")]
+position = Vector2(568, -39)
+collision_layer = 3
+
+[node name="ProjectileContainer" type="Node2D" parent="."]
+top_level = true
+
+[node name="RichTextLabel" type="RichTextLabel" parent="."]
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 96.0
+offset_bottom = 45.0
